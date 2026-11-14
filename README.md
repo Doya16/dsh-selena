@@ -11,8 +11,9 @@
 [下载插件](https://www.npmjs.com/package/dsh-selena) · [开始使用](#开始使用) · [完整包版（不经插件市场）](https://github.com/Doya16/selena-deepseek-pet) · [问题反馈](https://github.com/Doya16/dsh-selena/issues) · [English](README.en.md)
 <!-- DEMO-LINKS：视频定稿后，在“下载插件”后面加 [完整演示](https://github.com/Doya16/selena-deepseek-pet/releases/download/v1.0.5/<成片>.mp4)；发到 B 站后，在这一行上面加一行 [B站视频：<标题>](<链接>)。 -->
 
-<!-- COVER：封面定稿后换成 ![赛琳娜桌宠](https://raw.githubusercontent.com/Doya16/dsh-selena/<提交>/docs/social/cover-landscape.jpg)，下一行加横屏 / 4:3 封面链接。 -->
-![赛琳娜在 16 种交互里的表情（花嫁）](https://raw.githubusercontent.com/Doya16/dsh-selena/v1.0.5/desktop/docs/images/events-bridal.jpg)
+![赛琳娜桌宠：已送达，请签收！](https://raw.githubusercontent.com/Doya16/dsh-selena/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-landscape.jpg)
+
+[横屏封面](https://github.com/Doya16/dsh-selena/blob/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-landscape.jpg) · [4:3 封面](https://github.com/Doya16/dsh-selena/blob/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-4x3.jpg)
 
 摸摸头、拖一拖，她会换个表情、用自己的声音回应你。任务进行时她跟着换表情，完成时说一句话，飘字告诉你这一轮花了多少、用了多久；坐久了，她会递上一杯奶茶提醒你休息。
 
@@ -54,6 +55,8 @@
 - **陪伴**：贴边藏起、全屏隐藏、每日小结；喝水久坐提醒的间隔和“稍后再提醒”的时长都能自己填。
 - **减少打扰**：一键“安静陪伴（静音）”；锁定后角色区域点击穿透，任务动画和提醒继续。
 - **保存与换电脑**：GIF、声音、字幕、字体和全部设置可以一起导出，带到另一台电脑。
+
+![赛琳娜在 16 种交互里的表情（花嫁）](https://raw.githubusercontent.com/Doya16/dsh-selena/v1.0.5/desktop/docs/images/events-bridal.jpg)
 
 ## 开始使用
 

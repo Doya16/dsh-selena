@@ -11,8 +11,9 @@
 [Get the plugin](https://www.npmjs.com/package/dsh-selena) · [Get started](#get-started) · [Full package (without the plugin market)](https://github.com/Doya16/selena-deepseek-pet) · [Report an issue](https://github.com/Doya16/dsh-selena/issues) · [中文](README.md)
 <!-- DEMO-LINKS: when the video is final, add [Watch the demo](https://github.com/Doya16/selena-deepseek-pet/releases/download/v1.0.5/<video>.mp4) after "Get the plugin"; add the Bilibili link if it is published there. -->
 
-<!-- COVER: when the cover is chosen, replace the image below with the landscape cover (raw URL pinned to a commit) and link the 4:3 version on the next line. -->
-![Selena's expressions for the 16 interactions (bridal outfit)](https://raw.githubusercontent.com/Doya16/dsh-selena/v1.0.5/desktop/docs/images/events-bridal.jpg)
+![Selena desktop pet: delivered, please sign for her!](https://raw.githubusercontent.com/Doya16/dsh-selena/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-landscape.jpg)
+
+[Landscape cover](https://github.com/Doya16/dsh-selena/blob/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-landscape.jpg) · [4:3 cover](https://github.com/Doya16/dsh-selena/blob/9431a65636dd085064434b64c2cde83191d2b814/docs/social/cover-4x3.jpg)
 
 Pat her or drag her and she answers with a new expression and her own voice. While a task runs her expression follows it; when it finishes she says a line, and floating text shows what the turn cost and how long it took. Sit too long and she hands you a cup of milk tea to remind you to take a break.
 
@@ -54,6 +55,8 @@ These are the real program's windows; balances and costs are example values.
 - **Companion**: edge docking, hiding in full screen, a daily recap, and a water-and-stretch reminder whose interval and "remind me later" time you choose.
 - **Fewer interruptions**: one-click "quiet companion" (mute); when locked, clicks pass through her while task animations and reminders carry on.
 - **Take it with you**: export GIFs, voices, subtitles, fonts and all settings together and bring them to another computer.
+
+![Selena's expressions for the 16 interactions (bridal outfit)](https://raw.githubusercontent.com/Doya16/dsh-selena/v1.0.5/desktop/docs/images/events-bridal.jpg)
 
 ## Get started
 
