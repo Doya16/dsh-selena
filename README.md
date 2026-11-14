@@ -14,7 +14,7 @@
 
 这是 [赛琳娜 DeepSeek 桌宠](https://github.com/Doya16/selena-deepseek-pet) 的 **Harness 完整版插件**：在 Harness 里安装并启用插件，从插件入口下载和启动完整桌宠，保留全部桌面功能；移除了创建桌面快捷方式和一键部署脚本。完整包版继续保留，可按习惯选择；两者不要同时运行，否则会出现两只桌宠。
 
-**使用条件：** Windows 10（1809 及以后）/ 11 x64、本机 DeepSeek Harness。首次启动时下载完整程序（约 SIZE_MIB MiB），无需安装 Python。
+**使用条件：** Windows 10（1809 及以后）/ 11 x64、本机 DeepSeek Harness。首次启动时下载完整程序（约 345 MiB），无需安装 Python。
 
 ## 可以做什么
 
