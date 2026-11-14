@@ -45,8 +45,7 @@ build_info=dict(version=VERSION,repository='https://github.com/Doya16/dsh-selena
     system=platform.system(),architecture=platform.machine(),
     dependencies={name:importlib.metadata.version(name) for name in
         ('PyInstaller','PySide6','Pillow','soundfile','cffi','numpy','imageio-ffmpeg')})
-(dest/'BUILD_INFO.json').write_text(json.dumps(build_info,indent=2)+'
-',encoding='utf8')
+(dest/'BUILD_INFO.json').write_text(json.dumps(build_info,indent=2)+'\n',encoding='utf8')
 # The independent helper runs outside the directory that it replaces.
 helper_dest=root/'build/updater-dist'
 helper_args=[sys.executable,'-m','PyInstaller','--clean','--noconfirm','--onefile','--windowed','--name','selena-updater','--icon',str(root/'resources/icons/app.ico'),'--version-file',str(root/'tools/updater_version.txt'),'--paths',str(root),'--distpath',str(helper_dest),'--workpath',str(root/'build/updater'),'--specpath',str(root/'build/updater'),'--exclude-module','PySide6','--exclude-module','numpy','--exclude-module','PIL',str(root/'tools/run_updater.py')]
