@@ -6,6 +6,8 @@
 
 **《战双帕弥什》赛琳娜陪你使用 DeepSeek Harness：跟随任务切换表情，用她的声音回应你。**
 
+**v1.0.6**：一键更新后自动删除旧的程序版本：以前每次更新都会多留一份约 265 MB 的旧程序，现在新版启动两分钟后清理掉，只保留当前版本；还在使用的旧版本留到下次再删。
+
 **v1.0.5**：首个插件市场版本，内容与 [赛琳娜 DeepSeek 桌宠](https://github.com/Doya16/selena-deepseek-pet) 完整包 v1.0.5 相同：花嫁表情配好 16 种交互，表情库共 128 张，115 条赛琳娜语音（含字幕），台词一旦开始就完整说完，“稍后再提醒”可以自己填时长。
 
 [下载插件](https://www.npmjs.com/package/dsh-selena) · [开始使用](#开始使用) · [完整包版（不经插件市场）](https://github.com/Doya16/selena-deepseek-pet) · [问题反馈](https://github.com/Doya16/dsh-selena/issues) · [English](README.en.md)
@@ -67,12 +69,12 @@
 
 安装后启用插件即可，不需要完整包版的 `dsh-selena-pet` 连接插件。完整包版用户迁入：在完整包版「设置 → 保存与迁移」导出配置素材 ZIP，再在插件版的同一位置导入。
 
-[npm 包](https://www.npmjs.com/package/dsh-selena) 名称为 `dsh-selena`，当前插件版本 `1.0.5`。已提交 [社区收录申请 #494](https://github.com/polang233/dsh-plugin-index/issues/494)。插件入口约 0.3 MB，首次启动完整桌宠另需下载约 345 MiB。
+[npm 包](https://www.npmjs.com/package/dsh-selena) 名称为 `dsh-selena`，当前插件版本 `1.0.6`。已提交 [社区收录申请 #494](https://github.com/polang233/dsh-plugin-index/issues/494)。插件入口约 0.3 MB，首次启动完整桌宠另需下载约 345 MiB。
 
 独立 npm CLI 的用户可以向自己的非 `desktop` 配置安装，例如：
 
 ```powershell
-dsh plugin --profile selena add dsh-selena@1.0.5
+dsh plugin --profile selena add dsh-selena@1.0.6
 ```
 
 桌面客户端的 `desktop` 配置由客户端管理，不能用独立 npm CLI 直接修改。

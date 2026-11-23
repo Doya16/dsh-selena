@@ -72,7 +72,7 @@ The [npm package](https://www.npmjs.com/package/dsh-selena) is `dsh-selena`, cur
 Users of the standalone npm CLI can install it into their own non-`desktop` profile, for example:
 
 ```powershell
-dsh plugin --profile selena add dsh-selena@1.0.5
+dsh plugin --profile selena add dsh-selena@1.0.6
 ```
 
 The desktop client manages its `desktop` profile, which the standalone npm CLI cannot change.
