@@ -6,6 +6,8 @@
 
 **《战双帕弥什》赛琳娜陪你使用 DeepSeek Harness：跟随任务切换表情，用她的声音回应你。**
 
+**v1.0.8**：峰谷时刻默认改为算力余额框左边的循环箭头（红色高峰、绿色谷时），点一下在余额和「峰 · 倒计时」之间切换，余额框大小和样式不变；修复一键更新后拓展功能介绍显示「找不到文档」、设置页打开时峰谷时刻状态不显示；拓展功能页的选中状态更清楚。
+
 **v1.0.7**：新增峰谷时刻：桌宠旁的小圆点和切换倒计时显示 DeepSeek 现在按高峰还是谷时计费，也可以放在余额框左侧；贴边探头可以单独配音；语音指令、外部程序接口、对话模型和打字输入框改为单独下载的拓展功能包，默认不下载、不启用。
 
 **v1.0.6**：一键更新后自动删除旧的程序版本：以前每次更新都会多留一份约 265 MB 的旧程序，现在新版启动两分钟后清理掉，只保留当前版本；还在使用的旧版本留到下次再删。
@@ -71,12 +73,12 @@
 
 安装后启用插件即可，不需要完整包版的 `dsh-selena-pet` 连接插件。完整包版用户迁入：在完整包版「设置 → 保存与迁移」导出配置素材 ZIP，再在插件版的同一位置导入。
 
-[npm 包](https://www.npmjs.com/package/dsh-selena) 名称为 `dsh-selena`，当前插件版本 `1.0.7`。已提交 [社区收录申请 #494](https://github.com/polang233/dsh-plugin-index/issues/494)。插件入口约 0.3 MB，首次启动完整桌宠另需下载约 345 MiB。
+[npm 包](https://www.npmjs.com/package/dsh-selena) 名称为 `dsh-selena`，当前插件版本 `1.0.8`。已提交 [社区收录申请 #494](https://github.com/polang233/dsh-plugin-index/issues/494)。插件入口约 0.3 MB，首次启动完整桌宠另需下载约 345 MiB。
 
 独立 npm CLI 的用户可以向自己的非 `desktop` 配置安装，例如：
 
 ```powershell
-dsh plugin --profile selena add dsh-selena@1.0.7
+dsh plugin --profile selena add dsh-selena@1.0.8
 ```
 
 桌面客户端的 `desktop` 配置由客户端管理，不能用独立 npm CLI 直接修改。
