@@ -1,7 +1,7 @@
 {
   "version": "1.0.8",
-  "bytes": 361831079,
-  "sha256": "db9ee1f32a349e2de38b68fde298163d176a7d2b91797f79570dc1ed687a25af",
+  "bytes": 361836294,
+  "sha256": "ae98a6f662446e628d0f1651bdf950b2f32c36a8c622cf981ad5939e894ec87f",
   "url": "https://github.com/Doya16/dsh-selena/releases/download/v1.0.8/Selena-Windows-v1.0.8.zip",
   "program": {
     "schema": 1,
@@ -11,21 +11,21 @@
     "bridge_protocol": 1,
     "patch": {
       "name": "Selena-Program-Update-v1.0.8.zip",
-      "bytes": 127135588,
-      "sha256": "0f07d3c79050d06ffc94d6c8e45228106132bea297f979a0b5059409ae3f673a"
+      "bytes": 127140060,
+      "sha256": "5909f78481afd24371c4794f074f3a0c560165817071ecd07b0a5e039b2c1947"
     },
     "files": {
       "\u8d5b\u7433\u5a1cDeepSeek\u684c\u5ba0\u542f\u52a8.exe": {
-        "bytes": 8624966,
-        "sha256": "cce276ce464391efd51f2b9cff4bbf291809eaf2f23385425ac4e516384d4c35"
+        "bytes": 8624994,
+        "sha256": "4143f9d203d913817dc72cb16411d18ed4731eacc5a311db65ea56c72fc3fe03"
       },
       "tools/selena-updater.exe": {
-        "bytes": 8633424,
-        "sha256": "9b2cb120d2b9ed45238067eedd4a17445c369678a21678a2858863c238d4fe3b"
+        "bytes": 8632651,
+        "sha256": "4dc269b5a2309950ac76704266441604c38f43c2b3dec3e437c76adaf9315683"
       },
       "BUILD_INFO.json": {
         "bytes": 463,
-        "sha256": "2ce29f424cfa9d36bbc6ef1a15ca7c4b834943a5a3ac08174460639d4a99c8eb"
+        "sha256": "e761083e53073d7b88176d3a2dc845e289ddbce818bf203553be91ee9361e868"
       },
       "resources/icons/app.ico": {
         "bytes": 188811,
@@ -176,12 +176,12 @@
         "sha256": "a6d313407971bca669c4caa0e2e7eedf2a6060ce791d6517724fc6f05ac78276"
       },
       ".programs/1.0.8/\u8d5b\u7433\u5a1cDeepSeek\u684c\u5ba0\u542f\u52a8.exe": {
-        "bytes": 5834261,
-        "sha256": "a19e900c2323ee2ce306322779fb58e3a4079a9628040a675155dd2d73a990ac"
+        "bytes": 5834338,
+        "sha256": "9726c31e209094ab24859e9cc9490b1680c75a0e0a77128abac57096e2f63f20"
       },
       ".programs/1.0.8/_internal/base_library.zip": {
         "bytes": 1333490,
-        "sha256": "e5df98bcdaf9f5885cd95faf8150d8623ed613eb6a36265bd8e469c092eae611"
+        "sha256": "ecbc995b41c82db0b42d9b6e239e4f2c382cb8bb7776389b6418fbadf1d7c5e9"
       },
       ".programs/1.0.8/_internal/libcrypto-3-x64.dll": {
         "bytes": 8003376,
@@ -1296,8 +1296,8 @@
         "sha256": "b4d62f580518f333dc283ad937878edb32601c0785873be8f78116cea0aee3c2"
       },
       "selena_pet/config_io.py": {
-        "bytes": 10090,
-        "sha256": "c36408d59fb5b7fba92cb490eef53c1ee8e0ff6d1d10e4ee88e21285a3e15ecd"
+        "bytes": 10330,
+        "sha256": "179a68103dc15947353452ca484c889dfc6dbf4293dbab5495e02a3b8f61565f"
       },
       "selena_pet/control_guard.py": {
         "bytes": 853,
@@ -1502,6 +1502,22 @@
       "selena_pet/__main__.py": {
         "bytes": 80,
         "sha256": "3693716284d02af54f8e65876b60da66c85827136ebd6da842849421778389ec"
+      },
+      "selena_pet/extension_docs/chat-input.md": {
+        "bytes": 1116,
+        "sha256": "68db722ea14556576fdd086e3a3e556435a302f2e9c4d9705d158c16d2b75f17"
+      },
+      "selena_pet/extension_docs/chat-model.md": {
+        "bytes": 1406,
+        "sha256": "9350e4942266b19812827bab03d19f3232ff7dccf4517d6bf39c4539c1270761"
+      },
+      "selena_pet/extension_docs/external-interface.md": {
+        "bytes": 1230,
+        "sha256": "63c1e4f1276dd9daf0dc639e4ee8dd25c19c7c3c41628570c79015c16e1a6875"
+      },
+      "selena_pet/extension_docs/voice-commands.md": {
+        "bytes": 1114,
+        "sha256": "7d89d280b6ed38045638cf82dfdb59483468779b9f60a85b561fb745d5b250de"
       }
     }
   }
